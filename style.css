@@ -65,3 +65,36 @@ button:hover {
     background-color: #0055a5;
     /* Changes color when you hover */
 }
+
+/* Styling for the log table below the form */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    /* Removes double borders */
+    margin-top: 20px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    /* Rounds the corners of the table */
+}
+
+th {
+    background-color: #003366;
+    /* Matching your blue theme */
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #eeeeee;
+    font-size: 14px;
+    color: #333;
+}
+
+tr:hover {
+    background-color: #f9f9f9;
+    /* Highlights row when you hover */
+}
