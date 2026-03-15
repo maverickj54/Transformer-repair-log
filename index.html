@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="form-container">
+        <h2>Transformer Intake Form</h2>
+        <p>Use this to record new units arriving for repair.</p>
+
+        <form id="transformerForm">
+            <div class="input-section">
+                <label for="make">Transformer Make:</label>
+                <input type="text" id="make" placeholder="e.g., ABB, Schneider" required>
+            </div>
+
+            <div class="input-section">
+                <label for="serialNo">Serial Number:</label>
+                <input type="text" id="serialNo" placeholder="Enter Serial No." required>
+            </div>
+
+            <div class="input-section">
+                <label for="gNumber">G Number:</label>
+                <input type="text" id="gNumber" placeholder="Enter G Number" required>
+            </div>
+
+            <div class="input-section">
+                <label for="fault">Nature of Fault:</label>
+                <textarea id="fault" placeholder="Describe what is wrong..." required></textarea>
+            </div>
+
+            <div class="input-section">
+                <label for="dateIn">Date Brought:</label>
+                <input type="date" id="dateIn" required>
+            </div>
+
+            <div class="input-section">
+                <label for="broughtBy">Person who Brought it:</label>
+                <input type="text" id="broughtBy" placeholder="Client Name" required>
+            </div>
+
+            <button type="submit">Log Entry</button>
+        </form>
+        <div class="list-container">
+            <h3>Workshop Log</h3>
+            <table id="logTable" border="1">
+                <thead>
+                    <tr>
+                        <th>Serial No</th>
+                        <th>Make</th>
+                        <th>Fault</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+
+</html>
